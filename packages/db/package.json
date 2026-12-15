@@ -20,11 +20,11 @@
   "dependencies": {
     "@psikotest/core": "workspace:*",
     "drizzle-orm": "^0.45.4",
-    "postgres": "^4.2.0"
+    "postgres": "^4.3.0"
   },
   "devDependencies": {
     "@psikotest/tsconfig": "workspace:*",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "drizzle-kit": "^0.31.11",
     "tsx": "^4.23.15",
     "typescript": "~7.0.2"

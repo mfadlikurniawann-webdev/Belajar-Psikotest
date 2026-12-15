@@ -12,11 +12,11 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "resend": "^6.42.0"
+    "resend": "^6.44.0"
   },
   "devDependencies": {
     "@psikotest/tsconfig": "workspace:*",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "typescript": "~7.0.2",
     "vitest": "^5.1.2"
   }
